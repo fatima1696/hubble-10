@@ -13,8 +13,20 @@ export const toonGradient = () => {
 };
 type M = { color: string; flat?: boolean; map?: THREE.Texture | null; opacity?: number; emissive?: string; emissiveIntensity?: number };
 export const Toon: React.FC<M> = ({ color, flat = false, map = null, opacity = 1, emissive = '#000000', emissiveIntensity = 0 }) => (
-  <meshToonMaterial color={color} gradientMap={toonGradient()} flatShading={flat} map={map} transparent={opacity < 1} opacity={opacity} emissive={emissive} emissiveIntensity={emissiveIntensity} />
-);
+ <meshToonMaterial
+  color={color}
+  gradientMap={gradientMap}
+  map={map}
+  transparent={transparent}
+  opacity={opacity}
+  emissive={emissive}
+  emissiveIntensity={emissiveIntensity}
+  onUpdate={(m) => {
+    (m as THREE.MeshToonMaterial & { flatShading: boolean }).flatShading = true;
+    m.needsUpdate = true;
+  }}
+/>
+  
 const Ink: React.FC<{ ink: string }> = ({ ink }) => <meshBasicMaterial color={ink} side={1} />;       // side 1 = BackSide: the outline shell
 
 type T = { position?: [number, number, number]; rotation?: [number, number, number]; scale?: [number, number, number] | number; color: string; outline?: number; ink?: string; flat?: boolean; opacity?: number; emissive?: string; emissiveIntensity?: number; map?: THREE.Texture | null };

@@ -1,0 +1,158 @@
+{
+ "edgeVoice": "en-GB-RyanNeural",
+ "espeakVoice": "en-gb+m3",
+ "leadIn": 0.6,
+ "tail": 1.2,
+ "defaults": {
+  "rate": -6,
+  "pitch": -2,
+  "pauseAfter": 0.5
+ },
+ "lines": [
+  {
+   "rate": -8,
+   "pitch": -3,
+   "pauseAfter": 0.6
+  },
+  {
+   "rate": -2,
+   "pitch": 0,
+   "pauseAfter": 0.45
+  },
+  {
+   "rate": -8,
+   "pitch": -2,
+   "pauseAfter": 0.5
+  },
+  {
+   "rate": -10,
+   "pitch": -2,
+   "pauseAfter": 0.5
+  },
+  {
+   "rate": -4,
+   "pitch": 2,
+   "pauseAfter": 0.55
+  },
+  {
+   "rate": -6,
+   "pitch": -2,
+   "pauseAfter": 0.9
+  },
+  {
+   "rate": -10,
+   "pitch": -5,
+   "pauseAfter": 0.6
+  },
+  {
+   "rate": -16,
+   "pitch": -6,
+   "pauseAfter": 0.8
+  },
+  {
+   "rate": -4,
+   "pitch": -3,
+   "pauseAfter": 0.5
+  },
+  {
+   "rate": -8,
+   "pitch": -2,
+   "pauseAfter": 0.5
+  },
+  {
+   "rate": -8,
+   "pitch": 0,
+   "pauseAfter": 0.6
+  },
+  {
+   "rate": -10,
+   "pitch": -3,
+   "pauseAfter": 0.6
+  },
+  {
+   "rate": -6,
+   "pitch": -2,
+   "pauseAfter": 0.5
+  },
+  {
+   "rate": -12,
+   "pitch": -4,
+   "pauseAfter": 0.8
+  },
+  {
+   "rate": -6,
+   "pitch": -3,
+   "pauseAfter": 0.6
+  },
+  {
+   "rate": -10,
+   "pitch": -3,
+   "pauseAfter": 0.5
+  },
+  {
+   "rate": -12,
+   "pitch": -4,
+   "pauseAfter": 0.7
+  },
+  {
+   "rate": -14,
+   "pitch": -6,
+   "pauseAfter": 0.9
+  },
+  {
+   "rate": -2,
+   "pitch": 2,
+   "pauseAfter": 0.5
+  },
+  {
+   "rate": -4,
+   "pitch": 1,
+   "pauseAfter": 0.5
+  },
+  {
+   "rate": -4,
+   "pitch": 0,
+   "pauseAfter": 0.55
+  },
+  {
+   "rate": -6,
+   "pitch": 1,
+   "pauseAfter": 0.5
+  },
+  {
+   "rate": -2,
+   "pitch": 0,
+   "pauseAfter": 0.45
+  },
+  {
+   "rate": -6,
+   "pitch": -1,
+   "pauseAfter": 0.9
+  },
+  {
+   "rate": -8,
+   "pitch": 2,
+   "pauseAfter": 0.6
+  },
+  {
+   "rate": 0,
+   "pitch": 3,
+   "pauseAfter": 0.4
+  },
+  {
+   "rate": -6,
+   "pitch": 2,
+   "pauseAfter": 0.5
+  },
+  {
+   "rate": -4,
+   "pitch": 0,
+   "pauseAfter": 0.5
+  },
+  {
+   "rate": -12,
+   "pitch": -3,
+   "pauseAfter": 1.0
+  }
+ ]
+}

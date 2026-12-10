@@ -1,0 +1,626 @@
+{
+ "meta": {
+  "id": "hubble",
+  "fps": 30,
+  "width": 720,
+  "height": 1280,
+  "voiceFile": "voice.mp3",
+  "bedFile": "music/bed.mp3"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "component": "HubbleHook",
+   "sentences": [
+    0,
+    0
+   ],
+   "visual": {
+    "setup": "orbit-exterior",
+    "scale": "orbital",
+    "camera": "orbit-wide",
+    "palette": "sunrise-blue",
+    "background": "earth-limb",
+    "subject": "hubble-toy",
+    "light": "sun-glare",
+    "style": "toon-3d"
+   },
+   "phenomena": [
+    {
+     "sound": "spacecraft hum (bed) and attitude-thruster puffs",
+     "driver": "craft curve; thruster firings"
+    },
+    {
+     "sound": "data-link blips",
+     "driver": "Hubble sending its images"
+    }
+   ]
+  },
+  {
+   "id": "launch",
+   "component": "HubbleLaunch",
+   "sentences": [
+    1,
+    1
+   ],
+   "xf": 0.3,
+   "xfStyle": "whip",
+   "visual": {
+    "setup": "launch-pad",
+    "scale": "huge",
+    "camera": "low-angle-follow",
+    "palette": "day-sky-orange",
+    "background": "coast-pad",
+    "subject": "shuttle-stack",
+    "light": "warm-sun",
+    "style": "toon-3d"
+   },
+   "phenomena": [
+    {
+     "sound": "ignition whoomph, rocket roar (bed) and rumble thumps",
+     "driver": "roar curve; the engines"
+    }
+   ]
+  },
+  {
+   "id": "mirror",
+   "component": "HubbleMirror",
+   "sentences": [
+    2,
+    4
+   ],
+   "xf": 0.35,
+   "xfStyle": "wipe",
+   "visual": {
+    "setup": "mirror-stand",
+    "scale": "meter",
+    "camera": "orbit-close",
+    "palette": "warm-lab-peach",
+    "background": "cleanroom",
+    "subject": "primary-mirror",
+    "light": "soft-key",
+    "style": "toon-3d"
+   },
+   "phenomena": [
+    {
+     "sound": "polishing-machine whirr (bed) and rub ticks",
+     "driver": "polish curve; the polisher pad sweeping the mirror"
+    }
+   ]
+  },
+  {
+   "id": "firstlight",
+   "component": "HubbleFirstLight",
+   "sentences": [
+    5,
+    7
+   ],
+   "xf": 0.4,
+   "xfStyle": "flash",
+   "visual": {
+    "setup": "first-light-monitor",
+    "scale": "sky",
+    "camera": "flat-front",
+    "palette": "night-indigo",
+    "background": "starfield",
+    "subject": "star-monitor",
+    "light": "none",
+    "style": "monitor-2d"
+   },
+   "phenomena": [
+    {
+     "sound": "image-data blips",
+     "driver": "each scan line of the first image arriving"
+    }
+   ]
+  },
+  {
+   "id": "profile",
+   "component": "HubbleProfile",
+   "sentences": [
+    8,
+    10
+   ],
+   "xf": 0.3,
+   "xfStyle": "fade",
+   "visual": {
+    "setup": "profile-diagram",
+    "scale": "micrometer",
+    "camera": "flat-section",
+    "palette": "navy-amber",
+    "background": "blueprint-grid",
+    "subject": "mirror-profile-and-hair",
+    "light": "none",
+    "style": "flat-2d"
+   },
+   "phenomena": [
+    {
+     "sound": "instrument measuring ticks",
+     "driver": "each sample of the mirror surface being measured"
+    }
+   ]
+  },
+  {
+   "id": "rig",
+   "component": "HubbleRig",
+   "sentences": [
+    11,
+    13
+   ],
+   "xf": 0.5,
+   "xfStyle": "whip",
+   "visual": {
+    "setup": "test-hangar",
+    "scale": "meter-to-millimeter",
+    "camera": "hangar-push-in",
+    "palette": "steel-red",
+    "background": "dark-hangar",
+    "subject": "null-corrector-cage",
+    "light": "red-laser",
+    "style": "toon-3d"
+   },
+   "phenomena": [
+    {
+     "sound": "polisher whirr (bed)",
+     "driver": "mirror being polished"
+    },
+    {
+     "sound": "laser-test ticks",
+     "driver": "the test beam bouncing off the mirror"
+    },
+    {
+     "sound": "ratchet clicks",
+     "driver": "the field lens being fixed 1.3 mm out of place"
+    }
+   ]
+  },
+  {
+   "id": "rays",
+   "component": "HubbleRays",
+   "sentences": [
+    14,
+    16
+   ],
+   "xf": 0.3,
+   "xfStyle": "wipe",
+   "visual": {
+    "setup": "ray-trace",
+    "scale": "metres-to-micrometres",
+    "camera": "vertical-section-then-card",
+    "palette": "black-cyan",
+    "background": "neon-grid",
+    "subject": "light-rays",
+    "light": "self-glow",
+    "style": "glow-3d"
+   },
+   "phenomena": [
+    {
+     "sound": "light-ray ticks",
+     "driver": "each pair of rays reflecting off the primary"
+    },
+    {
+     "sound": "data blips",
+     "driver": "the blurred star image forming"
+    }
+   ]
+  },
+  {
+   "id": "orbitfar",
+   "component": "HubbleOrbitFar",
+   "sentences": [
+    17,
+    18
+   ],
+   "xf": 0.4,
+   "xfStyle": "flash",
+   "visual": {
+    "setup": "orbit-far",
+    "scale": "planetary",
+    "camera": "distant-wide",
+    "palette": "earth-blue",
+    "background": "earth-dominant",
+    "subject": "earth-and-orbit-ring",
+    "light": "sun-terminator",
+    "style": "toon-3d"
+   },
+   "phenomena": [
+    {
+     "sound": "spacecraft hum (bed) and thruster puffs",
+     "driver": "craft curve; thruster firings"
+    },
+    {
+     "sound": "data-link blips",
+     "driver": "Hubble far above Earth"
+    }
+   ]
+  },
+  {
+   "id": "correction",
+   "component": "HubbleCorrection",
+   "sentences": [
+    19,
+    20
+   ],
+   "xf": 0.3,
+   "xfStyle": "fade",
+   "visual": {
+    "setup": "costar-optics",
+    "scale": "abstract-to-atomic",
+    "camera": "glasses-then-orbit-around-box",
+    "palette": "paper-teal",
+    "background": "deep-space-teal",
+    "subject": "glasses-and-costar",
+    "light": "cyan-beams",
+    "style": "toon-3d"
+   },
+   "phenomena": [
+    {
+     "sound": "light-ray ticks",
+     "driver": "each beam reaching its mirror"
+    },
+    {
+     "sound": "mechanical ratchets",
+     "driver": "the mirror arms deploying"
+    },
+    {
+     "sound": "focus-lock chirp",
+     "driver": "the beams meeting at one point"
+    }
+   ]
+  },
+  {
+   "id": "servicing",
+   "component": "HubbleServicing",
+   "sentences": [
+    21,
+    23
+   ],
+   "xf": 0.5,
+   "xfStyle": "whip",
+   "visual": {
+    "setup": "shuttle-bay",
+    "scale": "macro",
+    "camera": "orbit-bay-close",
+    "palette": "white-gold",
+    "background": "earth-below",
+    "subject": "shuttle-bay-astronauts",
+    "light": "sun-hard",
+    "style": "toon-3d"
+   },
+   "phenomena": [
+    {
+     "sound": "tool ratchet clicks",
+     "driver": "astronauts working and the optics docking"
+    },
+    {
+     "sound": "suit radio hiss (bed) and thruster puffs",
+     "driver": "radio curve; shuttle thrusters"
+    }
+   ]
+  },
+  {
+   "id": "results",
+   "component": "HubbleResults",
+   "sentences": [
+    24,
+    26
+   ],
+   "xf": 0.3,
+   "xfStyle": "wipe",
+   "visual": {
+    "setup": "results-sky-and-galaxy",
+    "scale": "sky",
+    "camera": "flat-front-then-drift",
+    "palette": "night-violet",
+    "background": "starfield",
+    "subject": "star-monitor-and-galaxy",
+    "light": "none",
+    "style": "monitor-2d"
+   },
+   "phenomena": [
+    {
+     "sound": "focus-lock chirp rising",
+     "driver": "the image sharpening"
+    },
+    {
+     "sound": "image-data blips",
+     "driver": "galaxy detail arriving"
+    }
+   ]
+  },
+  {
+   "id": "timeline",
+   "component": "HubbleTimeline",
+   "sentences": [
+    27,
+    27
+   ],
+   "xf": 0.4,
+   "xfStyle": "flash",
+   "visual": {
+    "setup": "timeline",
+    "scale": "years",
+    "camera": "flat-front",
+    "palette": "ink-gold",
+    "background": "blueprint-grid",
+    "subject": "timeline-bar",
+    "light": "none",
+    "style": "flat-2d"
+   },
+   "phenomena": [
+    {
+     "sound": "data blips",
+     "driver": "each three-year tick of the timeline"
+    }
+   ]
+  },
+  {
+   "id": "closing",
+   "component": "HubbleClosing",
+   "sentences": [
+    28,
+    28
+   ],
+   "xf": 0.3,
+   "xfStyle": "fade",
+   "visual": {
+    "setup": "orbit-exterior",
+    "scale": "orbital",
+    "camera": "pull-back-to-start",
+    "palette": "sunrise-blue",
+    "background": "earth-limb",
+    "subject": "hubble-toy",
+    "light": "sun-glare",
+    "style": "toon-3d"
+   },
+   "phenomena": [
+    {
+     "sound": "spacecraft hum (bed) and thruster puffs",
+     "driver": "craft curve; thruster firings"
+    },
+    {
+     "sound": "data-link blips",
+     "driver": "Hubble still at work"
+    }
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "type": "title",
+   "sentence": 0,
+   "offset": 0.3,
+   "dur": 2.6,
+   "x": 0.5,
+   "y": 0.16,
+   "text": "The 1.3 mm mistake"
+  },
+  {
+   "type": "pill",
+   "sentence": 1,
+   "offset": 0.3,
+   "dur": 1.8,
+   "x": 0.5,
+   "y": 0.2,
+   "text": "April 1990"
+  },
+  {
+   "type": "pill",
+   "sentence": 2,
+   "offset": 0.9,
+   "dur": 1.8,
+   "x": 0.5,
+   "y": 0.2,
+   "text": "2.4 m wide"
+  },
+  {
+   "type": "pill",
+   "sentence": 11,
+   "offset": 0.4,
+   "dur": 2.0,
+   "x": 0.5,
+   "y": 0.2,
+   "text": "not to scale"
+  },
+  {
+   "type": "pill",
+   "sentence": 13,
+   "offset": 1.6,
+   "dur": 1.8,
+   "x": 0.5,
+   "y": 0.2,
+   "text": "1.3 mm"
+  },
+  {
+   "type": "pill",
+   "sentence": 17,
+   "offset": 1.0,
+   "dur": 2.0,
+   "x": 0.5,
+   "y": 0.2,
+   "text": "enlarged, not to scale"
+  },
+  {
+   "type": "pill",
+   "sentence": 21,
+   "offset": 0.4,
+   "dur": 2.2,
+   "x": 0.5,
+   "y": 0.2,
+   "text": "December 1993"
+  },
+  {
+   "type": "pill",
+   "sentence": 22,
+   "offset": 0.6,
+   "dur": 2.0,
+   "x": 0.5,
+   "y": 0.2,
+   "text": "5 spacewalks"
+  },
+  {
+   "type": "pill",
+   "sentence": 28,
+   "offset": 0.5,
+   "dur": 1.6,
+   "x": 0.5,
+   "y": 0.2,
+   "text": "1.3 mm"
+  }
+ ],
+ "curves": {
+  "roar": [
+   {
+    "sentence": 0,
+    "offset": 3.0,
+    "v": 0
+   },
+   {
+    "sentence": 1,
+    "offset": 0.0,
+    "v": 0
+   },
+   {
+    "sentence": 1,
+    "offset": 0.25,
+    "v": 0.9
+   },
+   {
+    "sentence": 2,
+    "offset": 0.2,
+    "v": 0.0
+   }
+  ],
+  "polish": [
+   {
+    "sentence": 1,
+    "v": 0
+   },
+   {
+    "sentence": 2,
+    "offset": 0.3,
+    "v": 0.6
+   },
+   {
+    "sentence": 4,
+    "v": 0.6
+   },
+   {
+    "sentence": 5,
+    "offset": 0.5,
+    "v": 0
+   },
+   {
+    "sentence": 11,
+    "v": 0
+   },
+   {
+    "sentence": 11,
+    "offset": 0.3,
+    "v": 0.5
+   },
+   {
+    "sentence": 12,
+    "v": 0.2
+   },
+   {
+    "sentence": 13,
+    "v": 0
+   }
+  ],
+  "craft": [
+   {
+    "sentence": 0,
+    "v": 0.7
+   },
+   {
+    "sentence": 0,
+    "offset": 3.5,
+    "v": 0.7
+   },
+   {
+    "sentence": 1,
+    "offset": 0.0,
+    "v": 0
+   },
+   {
+    "sentence": 16,
+    "v": 0
+   },
+   {
+    "sentence": 17,
+    "offset": 0.3,
+    "v": 0.7
+   },
+   {
+    "sentence": 18,
+    "v": 0.7
+   },
+   {
+    "sentence": 19,
+    "offset": 0.3,
+    "v": 0
+   },
+   {
+    "sentence": 21,
+    "v": 0
+   },
+   {
+    "sentence": 21,
+    "offset": 0.5,
+    "v": 0.6
+   },
+   {
+    "sentence": 23,
+    "v": 0.6
+   },
+   {
+    "sentence": 24,
+    "offset": 0.4,
+    "v": 0
+   },
+   {
+    "sentence": 27,
+    "v": 0
+   },
+   {
+    "sentence": 28,
+    "v": 0.7
+   },
+   {
+    "sentence": 29,
+    "v": 0.7
+   }
+  ],
+  "radio": [
+   {
+    "sentence": 20,
+    "v": 0
+   },
+   {
+    "sentence": 21,
+    "offset": 0.3,
+    "v": 0.5
+   },
+   {
+    "sentence": 23,
+    "v": 0.5
+   },
+   {
+    "sentence": 24,
+    "offset": 0.3,
+    "v": 0
+   }
+  ]
+ },
+ "heroes": [
+  {
+   "sentence": 13,
+   "offset": 1.6
+  },
+  {
+   "sentence": 24,
+   "offset": 0.8
+  }
+ ]
+}
